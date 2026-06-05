@@ -23,3 +23,4 @@
 
 - **Website:** https://hermes-agent.nousresearch.com
 - **GitHub:** https://github.com/NousResearch/hermes-agent
+- **Playground Repo:** https://github.com/nexuslbs/playground
